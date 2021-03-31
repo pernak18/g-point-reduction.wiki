@@ -1,33 +1,57 @@
 From Jen Delamere:
 
 > General Definitions
+>
 > lw: longwave
+>
 > sw: shortwave
+>
 > key (aka major): only has key species in each band (choices are: h2o, co2, o3, n2o, co, ch4, o2)
+>
 > minor: can be any key OR one of the xsections
 >
 > gas 01: H2O
+>
 > gas 02: CO2
+>
 > gas 03: O3
+>
 > gas 04: N2O
+>
 > gas 05: CO
+>
 > gas 06: CH4
+>
 > gas 07: O2
+>
 > minor-08: H2O continuum
+>
 > minor-09: CCL4
+>
 > minor-10: CFC11
+>
 > minor-11: CFC12
+>
 > minor-12: CFC22
+>
 > minor-13: HFC-143a
+>
 > minor-14: HFC-125
+>
 > minor-15: HFC-23
+>
 > minor-16: HFC-32
+>
 > minor-17: HFC-134a
+>
 > minor-18: CF4
+>
 > minor-19: NO2 (as a x-section)
 >
 > garand: 42 atmospheres, 7 species are populated (h2o,co2,o3,n2o,co,ch4,o3) + broadener
+>
 > garand-xsecs: garand + all cross sections (minor-09 to minor-19)
+>
 > garand-minor-09 (..19): garand + single cross-section
 
 To start this _g_-point reduction work, Robert initially provided a template netCDF that has a `record` dimension that is largely consistent with Jen's (unit-offset) numbering scheme:
