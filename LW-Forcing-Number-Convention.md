@@ -70,22 +70,22 @@ To start this _g_-point reduction work, Robert initially provided a template net
 
 Currently, these two schemes are largely consistent with each other through the 7th "record," and then we can adopt Jen's convention after that record. The files that she has provided, though, do not have the water vapor continuum record, so we have swapped it for `lblrtm-lw-flux-inputs-outputs-garand-xsecs-all.nc` and then continue with the numbering scheme for gases 9-19. The full suite of scenarios and their order in the `record` dimension of the netCDF (now zero-offset) is thus:
 
-0. rrtmgp-lw-flux-inputs-outputs-garand-all.nc
-1. rrtmgp-lw-flux-inputs-outputs-preind-all.nc
-2. rrtmgp-lw-flux-inputs-outputs-preind-dbl_ch4-all.nc
-3. rrtmgp-lw-flux-inputs-outputs-preind-dbl_co2-all.nc
-4. rrtmgp-lw-flux-inputs-outputs-preind-present_n2o-all.nc
-5. rrtmgp-lw-flux-inputs-outputs-preind-quad_ch4-all.nc
-6. rrtmgp-lw-flux-inputs-outputs-preind-quad_co2-all.nc
-7. rrtmgp-lw-flux-inputs-outputs-garand-xsecs-all.nc
-8. rrtmgp-lw-flux-inputs-outputs-garand-minor-09-all.nc
-9. rrtmgp-lw-flux-inputs-outputs-garand-minor-10-all.nc
-10. rrtmgp-lw-flux-inputs-outputs-garand-minor-11-all.nc
-11. rrtmgp-lw-flux-inputs-outputs-garand-minor-12-all.nc
-12. rrtmgp-lw-flux-inputs-outputs-garand-minor-13-all.nc
-13. rrtmgp-lw-flux-inputs-outputs-garand-minor-14-all.nc
-14. rrtmgp-lw-flux-inputs-outputs-garand-minor-15-all.nc
-15. rrtmgp-lw-flux-inputs-outputs-garand-minor-16-all.nc
-16. rrtmgp-lw-flux-inputs-outputs-garand-minor-17-all.nc
-17. rrtmgp-lw-flux-inputs-outputs-garand-minor-18-all.nc
-18. rrtmgp-lw-flux-inputs-outputs-garand-minor-19-all.nc
+1. rrtmgp-lw-flux-inputs-outputs-garand-all.nc
+2. rrtmgp-lw-flux-inputs-outputs-preind-all.nc
+3. rrtmgp-lw-flux-inputs-outputs-preind-dbl_ch4-all.nc
+4. rrtmgp-lw-flux-inputs-outputs-preind-dbl_co2-all.nc
+5. rrtmgp-lw-flux-inputs-outputs-preind-present_n2o-all.nc
+6. rrtmgp-lw-flux-inputs-outputs-preind-quad_ch4-all.nc
+7. rrtmgp-lw-flux-inputs-outputs-preind-quad_co2-all.nc
+8. rrtmgp-lw-flux-inputs-outputs-garand-xsecs-all.nc
+9. rrtmgp-lw-flux-inputs-outputs-garand-minor-09-all.nc
+10. rrtmgp-lw-flux-inputs-outputs-garand-minor-10-all.nc
+11. rrtmgp-lw-flux-inputs-outputs-garand-minor-11-all.nc
+12. rrtmgp-lw-flux-inputs-outputs-garand-minor-12-all.nc
+13. rrtmgp-lw-flux-inputs-outputs-garand-minor-13-all.nc
+14. rrtmgp-lw-flux-inputs-outputs-garand-minor-14-all.nc
+15. rrtmgp-lw-flux-inputs-outputs-garand-minor-15-all.nc
+16. rrtmgp-lw-flux-inputs-outputs-garand-minor-16-all.nc
+17. rrtmgp-lw-flux-inputs-outputs-garand-minor-17-all.nc
+18. rrtmgp-lw-flux-inputs-outputs-garand-minor-18-all.nc
+19. rrtmgp-lw-flux-inputs-outputs-garand-minor-19-all.nc
