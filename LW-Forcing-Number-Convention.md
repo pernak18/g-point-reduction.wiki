@@ -1,3 +1,5 @@
+# Delamere Definitions <a name="JD></a>
+
 From Jen Delamere:
 
 > General Definitions
@@ -53,6 +55,8 @@ From Jen Delamere:
 > garand-xsecs: garand + all cross sections (minor-09 to minor-19)
 >
 > garand-minor-09 (..19): garand + single cross-section
+
+# _g_-Point Reduction Convention <a name="reduction"></a>
 
 To start this _g_-point reduction work, Robert initially provided a template netCDF that has a `record` dimension that is largely consistent with Jen's (unit-offset) numbering scheme:
 
