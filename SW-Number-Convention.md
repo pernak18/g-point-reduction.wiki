@@ -6,13 +6,4 @@
 6. `lblrtm-sw-flux-inputs-outputs-preind-quad_ch4-all.nc`
 7. `lblrtm-sw-flux-inputs-outputs-preind-quad_co2-all.nc`
 8. `lblrtm-sw-flux-inputs-outputs-garand-all.nc`
-9. empty
-10. empty
-12. empty
-13. empty
-14. empty
-15. empty
-16. empty
-17. empty
-18. empty
-19. `lblrtm-sw-flux-inputs-outputs-garand-minor-19-all.nc`
+9. `lblrtm-sw-flux-inputs-outputs-garand-minor-19-all.nc`
