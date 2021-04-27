@@ -1,6 +1,6 @@
 # Delamere Definitions <a name="JD"></a>
 
-From Jen Delamere:
+From Jen Delamere, see `/nas/project/rc/rc2/jdelamer/archive_rrtmgp_lbl_runs/runs_rrtmgp_trialsforgptred_march2021/archive_rrtmgp_lw.txt` and `/nas/project/rc/rc2/jdelamer/archive_rrtmgp_lbl_runs/runs_lblrtm_v12_8/archive_notes_lbl.txt`:
 
 > General Definitions
 >
