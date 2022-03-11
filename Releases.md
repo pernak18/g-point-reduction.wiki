@@ -24,6 +24,8 @@ band10_coefficients_LW_g01-02_iter128.nc, Trial: 84, Cost: 118.764473, Delta-Cos
 	flux_net, band_flux_net, heating_rate, heating_rate_7, flux_net_forcing_5, flux_net_forcing_6, flux_net_forcing_7, flux_net_forcing_9, flux_net_forcing_10, flux_net_forcing_11, flux_net_forcing_12, flux_net_forcing_13, flux_net_forcing_14, flux_net_forcing_15, flux_net_forcing_16, flux_net_forcing_17, flux_net_forcing_18 = 113.5947, 90.6815, 174.2331, 107.1839, 104.5321, 98.1737, 134.5906, 100.0000, 67.8260, 98.0498, 64.1422, 105.8882, 99.7019, 113.1595, 112.0786, 102.7855, 99.9564
 ```
 
+Could not find the analogous output for the SW, but the cost is 105.567.
+
 ```
 [wait for it...]
 ```
