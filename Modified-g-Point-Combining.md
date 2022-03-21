@@ -1,23 +1,30 @@
 Currently, the merged K and P in an iteration are defined in terms of the existing (i.e. at the time of the iteration) values as:
-Ki = wi * ki + wi+1 * ki+1
-Pi = Pi + Pi+1
-where the normalized (i.e. wi + wi+1 =1) weights are defined in terms of the existing weights as:
-wi  = i / (i + i+1) and wi+1  = i+1 / (i + i+1)
 
-We choose the g-points involved in the winning trial as before.
+> K<sub>i</sub> = w<sub>i</sub> * k<sub>i</sub> + w<sub>i+1</sub> * k<sub>i+1</sub>
+>
+> P<sub>i</sub> = P<sub>i</sub> + P<sub>i+1</sub>
 
-Define a modified merged K’ as
-K’i = (wi+w) * ki + (wi+1-w) * ki+1
-where w is set as a fraction x of the larger weight wi :
-w = x * wi
-Write w = n * x0 * wi.
-(The Planck merger is unchanged from above.)
+where the normalized (i.e. w<sub>i</sub> + w<sub>i+1</sub> = 1) weights are defined in terms of the existing weights as:
+w<sub>i</sub>  = &omega;<sub>i</sub> / (&omega;<sub>i</sub> + &omega;<sub>i+1</sub>) and w<sub>i+1</sub>  = &omega;<sub>i+1</sub> / (&omega;<sub>i</sub> + &omega;<sub>i+1</sub>)
 
-Call the winning trial K0, which has corresponding cost function CF0. (We now drop the subscript i denoting the trial.) If CF0 represents a non-trivial (to be defined) increase in the overall CF, we evaluate two variations on the winning trial K0 (corresponding cost function CF0) :  K-1 and K1, where Kn, w = n * x0 * wi.
-Let’s choose x0 = 0.05 for our first attempts at this.
+We choose the _g_-points involved in the winning trial as before.
 
-We end up with three pairs of points:  (n=-1,CF-1), (n=0,CF0), (n=1,CF1).
-----------------
+Define a modified merged K’ as:
+
+> K’<sub>i</sub> = (w<sub>i</sub>+&Delta;w) * k<sub>i</sub> + (w<sub>i+1</sub>-&Delta;w) * k<sub>i+1</sub>
+
+where &Delta;w is set as a fraction x of the larger weight w<sub>i</sub>:
+
+> &Delta;w = x * w<sub>i</sub>
+
+Write &Delta;w = n * x<sub>0</sub> * w<sub>i</sub> (The Planck merger is unchanged from above.)
+
+Call the winning trial K<sub>0</sub>, which has corresponding cost function CF<sub>0</sub>. (We now drop the subscript i denoting the trial.) If CF<sub>0</sub> represents a non-trivial (to be defined) increase in the overall CF, we evaluate two variations on the winning trial K<sub>0</sub> (corresponding cost function CF<sub>0</sub>) :  K<sub>-1</sub> and K<sub>1</sub>, where K<sub>n</sub>, &Delta;w = n * x<sub>0</sub> * w<sub>i</sub>.
+
+Let’s choose x<sub>i</sub> = 0.05 for our first attempts at this.
+
+We end up with three pairs of points:  (n=-1, CF-1), (n=0, CF<sub>0</sub>), (n=1, CF<sub>1</sub>).
+
 Label these (x1,y1),(x2,y2), (x3,y3).
 
 The minimum of the parabola through those points is 
