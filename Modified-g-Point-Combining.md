@@ -28,7 +28,7 @@ We end up with three pairs of points:  _(n=-1, CF-1)_, _(n=0, CF<sub>0</sub>)_, 
 Label these _(x<sub>1</sub>, y<sub>1</sub>)_, _(x<sub>2</sub>, y<sub>2</sub>)_, and _(x<sub>3</sub>, y<sub>3</sub>)_.
 
 The minimum of the parabola through those points is 
-_xmin = [x<sub>3</sub><sup>2</sup> * (y<sub>2</sub>-y<sub>1</sub>) + x<sub>2</sub><sup>2</sup> * (y<sub>1</sub>-y<sub>3</sub>) + x<sub>1</sub><sup>2</sup> * (y<sub>3</sub>-y<sub>2</sub>)] / {2 * [x<sub>3</sub> * (y<sub>2</sub>-y<sub>1</sub>) + x<sub>2</sub> * (y<sub>1</sub>-y<sub>3</sub>) + x<sub>1</sub> * (y<sub>3</sub>-y<sub>2</sub>)]}_
+_x<sub>min</sub> = [x<sub>3</sub><sup>2</sup> * (y<sub>2</sub>-y<sub>1</sub>) + x<sub>2</sub><sup>2</sup> * (y<sub>1</sub>-y<sub>3</sub>) + x<sub>1</sub><sup>2</sup> * (y<sub>3</sub>-y<sub>2</sub>)] / {2 * [x<sub>3</sub> * (y<sub>2</sub>-y<sub>1</sub>) + x<sub>2</sub> * (y<sub>1</sub>-y<sub>3</sub>) + x<sub>1</sub> * (y<sub>3</sub>-y<sub>2</sub>)]}_
 
 Compute _n<sub>min</sub> = x<sub>min</sub> / 0.05_. (This may need some experimentation.) 
 
