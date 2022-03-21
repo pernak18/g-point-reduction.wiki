@@ -1,4 +1,4 @@
-Project information for onboarding new people:
+NERSC project information for onboarding new people:
 
 - https://iris.nersc.gov/add-user
 - Project Name: E3SM
