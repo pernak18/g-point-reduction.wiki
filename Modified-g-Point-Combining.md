@@ -25,18 +25,22 @@ Let’s choose x<sub>i</sub> = 0.05 for our first attempts at this.
 
 We end up with three pairs of points:  (n=-1, CF-1), (n=0, CF<sub>0</sub>), (n=1, CF<sub>1</sub>).
 
-Label these (x1,y1),(x2,y2), (x3,y3).
+Label these (x<sub>1</sub>, y<sub>1</sub>),(x<sub>2</sub>, y<sub>2</sub>), and (x<sub>3</sub>, y<sub>3</sub>).
 
 The minimum of the parabola through those points is 
-xmin = [x32 * (y2-y1) + x22 * (y1-y3) + x12 * (y3-y2)] / {2 * [x3*(y2-y1) + x2*(y1-y3) + x1*(y3-y2)]}
+xmin = [x<sub>3</sub><sup>2</sup> * (y<sub>2</sub>-y<sub>1</sub>) + x<sub>2</sub><sup>2</sup> * (y<sub>1</sub>-y<sub>3</sub>) + x<sub>1</sub><sup>2</sup> * (y<sub>3</sub>-y<sub>2</sub>)] / {2 * [x<sub>3</sub> * (y<sub>2</sub>-y<sub>1</sub>) + x<sub>2</sub> * (y<sub>1</sub>-y<sub>3</sub>) + x<sub>1</sub> * (y<sub>3</sub>-y<sub>2</sub>)]}
 
-Compute nmin = xmin /0.05. 
-(This may need some experimentation.) If nmin is outside of the range +-1, then the final winning trial will use the K that yields the lowest of the three CFs above. 
-If n is in the range +-1, then run a variation with nmin= xmin /0.05. 
-If the resulting change in CF (between the CF for xmin and the CF before this iteration) is negative or a trivial positive, then terminate and the final result of this trial will use nmin.
-If the resulting CF is greater than the other three, then the final winning trial will use the K that yields the lowest of the three CFs above. 
+Compute n<sub>min</sub> = x<sub>min</sub> /0.05. (This may need some experimentation.) 
+
+1. If n<sub>min</sub> is outside of the range +-1, then the final winning trial will use the K that yields the lowest of the three CFs above. 
+2. If n is in the range +-1, then run a variation with n<sub>min</sub> = x<sub>min</sub> / 0.05. 
+3. If the resulting change in CF (between the CF for x<sub>min</sub> and the CF before this iteration) is negative or a trivial positive, then terminate and the final result of this trial will use n<sub>min</sub>.
+4. If the resulting CF is greater than the other three, then the final winning trial will use the K that yields the lowest of the three CFs above. 
+
 Check some sort of convergence criterion (tbd).
+
 Choose the three points with lowest three CFs out of the four candidate points.
-Repeat  the steps below -------
+
+Repeat the steps below...
 
 
