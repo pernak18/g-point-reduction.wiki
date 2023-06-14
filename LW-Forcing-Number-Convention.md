@@ -68,7 +68,7 @@ To start this _g_-point reduction work, Robert initially provided a template net
 6. lblrtm-lw-flux-inputs-outputs-preind-quad_ch4-all.nc 
 7. lblrtm-lw-flux-inputs-outputs-preind-quad_co2-all.nc 
 
-Currently, these two schemes are largely consistent with each other through the 7th "record," and then we can adopt Jen's convention after that record. The files that she has provided, though, do not have the water vapor continuum record, so we have swapped it for `lblrtm-lw-flux-inputs-outputs-garand-xsecs-all.nc` and then continue with the numbering scheme for gases 9-19. The full suite of scenarios and their order in the `record` dimension of the netCDF (now zero-offset) is thus:
+Currently, these two schemes are largely consistent with each other through the 7th "record," and then we can adopt Jen's convention after that record. The files that she has provided, though, do not have the water vapor continuum record, so we have swapped it for `lblrtm-lw-flux-inputs-outputs-garand-xsecs-all.nc` and then continue with the numbering scheme for gases 9-19. The full suite of scenarios and their order in the `record` dimension of the netCDF is thus:
 
 1. rrtmgp-lw-flux-inputs-outputs-garand-all.nc
 2. rrtmgp-lw-flux-inputs-outputs-preind-all.nc
